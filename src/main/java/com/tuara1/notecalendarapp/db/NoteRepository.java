@@ -15,4 +15,5 @@ public interface NoteRepository {
     boolean deleteNote(int id);
 
     void updateNote(Note note);
+
 }

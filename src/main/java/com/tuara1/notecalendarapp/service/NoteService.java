@@ -20,6 +20,7 @@ public class NoteService {
 //        }
     }
 
+
     public List<Note> getAllNotes(){
         return repository.getAllNotes();
     }
